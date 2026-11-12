@@ -41,7 +41,7 @@ Everything is saved in the browser on the device you play on. There are no accou
 
 Use **Books → Backup and restore** to copy your adventures to another device or keep a backup.
 
-## Credits
+## Credits 
 
 Fonts: Pirata One, Alegreya and Alegreya SC, used under the SIL Open Font License (see the `fonts` folder).
 
